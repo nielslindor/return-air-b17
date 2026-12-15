@@ -13,3 +13,8 @@ Both units came back. That’s as far as this book goes.
 **Pencil, C17**  
 There is a little switch under the lip. I can hear you
 trying it from here. Can you do the other one instead?
+
+
+**Pencil, B04**  
+Right again. The ticket says it happens intermittently.
+It happens every time you put anything in my right ear.
