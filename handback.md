@@ -9,3 +9,7 @@
 
 **Stores**  
 Both units came back. That’s as far as this book goes.
+
+**Pencil, C17**  
+There is a little switch under the lip. I can hear you
+trying it from here. Can you do the other one instead?
