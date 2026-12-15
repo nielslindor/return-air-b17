@@ -14,6 +14,11 @@ python3 -m unittest -v
 The room is supposed to go quiet after the last unit comes back.
 A row here means the meter was still turning after stores printed a zero.
 
+**Outstanding exceptions**  
+[B17 / handback sheet](handback.md) · [original annotations](https://github.com/nielslindor/return-air-b17/commits/main/handback.md)
+
+[Westferry register](https://westferry.nielslinden.chatgpt.site/) · use the two fields printed on the sheet.
+
 
 ---
 
